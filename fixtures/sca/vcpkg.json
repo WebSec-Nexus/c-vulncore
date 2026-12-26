@@ -1,0 +1,14 @@
+{
+  "name": "test-vcpkg-project",
+  "version-string": "1.0.0",
+  "dependencies": [
+    {
+      "name": "openssl",
+      "version>=": "1.0.1f"
+    },
+    {
+      "name": "curl",
+      "version>=": "7.80.0"
+    }
+  ]
+}

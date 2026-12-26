@@ -1,0 +1,6 @@
+c-vulncore
+Copyright (c) 2026 WebSec-Nexus
+
+This product includes software developed at WebSec-Nexus.
+Designed for high-performance memory safety verification, Linux kernel observability,
+and native C/C++ supply chain auditing with zero external runtime dependencies.

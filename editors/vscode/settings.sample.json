@@ -1,0 +1,16 @@
+{
+  "c-vulncore.lsp.enable": true,
+  "c-vulncore.lsp.command": "node",
+  "c-vulncore.lsp.args": [
+    "./bin/c-vulncore.mjs",
+    "lsp"
+  ],
+  "c-vulncore.lsp.filetypes": [
+    "c",
+    "cpp",
+    "cuda"
+  ],
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  }
+}
